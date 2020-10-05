@@ -1,4 +1,4 @@
-## Editing Rooms.json
+## Editing rooms.json
 
 ### Information On The File
 
